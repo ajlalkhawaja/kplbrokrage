@@ -1,290 +1,909 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <title>KPL Brokerage | U.S. Freight Brokerage &amp; Logistics Solutions</title>
-  <meta name="description" content="KPL Brokerage is a full-service U.S. freight brokerage built on hundreds of carrier relationships. FTL, LTL, specialized, and expedited freight solutions nationwide."/>
-  <meta name="keywords" content="freight brokerage, logistics broker, FTL, LTL, trucking, nationwide freight, KPL Brokerage"/>
-  <link rel="canonical" href="https://www.kplbrokerage.com/"/>
-  <meta property="og:title" content="KPL Brokerage | U.S. Freight Brokerage"/>
-  <meta property="og:description" content="Built from a proven dispatch network with hundreds of carriers — KPL Brokerage isn't new to logistics."/>
-  <meta property="og:type" content="website"/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"KPL Brokerage","url":"https://www.kplbrokerage.com","description":"Full-service U.S. freight brokerage","contactPoint":{"@type":"ContactPoint","telephone":"+1-800-KPL-MOVE","contactType":"customer service","areaServed":"US"}}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="global.css"/>
-  <link rel="stylesheet" href="home.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPL Brokerage LLC | Reliable Freight Brokerage Across the USA – Fast, Safe & Affordable</title>
+  <meta name="description" content="KPL Brokerage LLC connects shippers with trusted carriers across all 48 states. Fast load matching, verified carriers, competitive rates. Get a quote today." />
+  <meta name="keywords" content="freight broker USA, truck dispatch services, load matching services, FTL shipping, LTL freight, refrigerated shipping, expedited freight, KPL Brokerage" />
+  <link rel="canonical" href="https://kplbrokerage.com/" />
+  <meta property="og:title" content="KPL Brokerage LLC | Reliable Freight Brokerage Across the USA" />
+  <meta property="og:description" content="We connect shippers with trusted carriers in minutes. Serving all 48 states." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kplbrokerage.com/" />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body data-page="home">
+<body>
 
-<div class="bg-scene" aria-hidden="true">
-  <div class="bg-gradient"></div>
-  <div class="orb orb-1"></div><div class="orb orb-2"></div>
-  <div class="orb orb-3"></div><div class="orb orb-4"></div>
-  <div class="grid-lines"></div>
-</div>
-
-<header class="navbar" id="navbar" role="banner">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="KPL Brokerage Home">
-      <span class="logo-icon"><svg viewBox="0 0 40 30" fill="none"><rect x="0" y="9" width="24" height="13" rx="3" fill="currentColor" opacity=".9"/><rect x="24" y="13" width="16" height="9" rx="2" fill="currentColor" opacity=".65"/><circle cx="7" cy="24" r="3.2" fill="currentColor"/><circle cx="31" cy="24" r="3.2" fill="currentColor"/><path d="M2 9L8 3l16 0v6" stroke="currentColor" stroke-width="1.4" fill="none" opacity=".5"/></svg></span>
-      <span class="logo-text">KPL <em>Brokerage</em></span>
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <img src="kpl_logo.png" alt="KPL Brokerage LLC" />
     </a>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="services.html" class="nav-link" data-nav="services">Services</a>
-      <a href="carriers.html" class="nav-link" data-nav="carriers">Carriers</a>
-      <a href="about.html"    class="nav-link" data-nav="about">About Us</a>
-      <a href="reviews.html"  class="nav-link" data-nav="reviews">Reviews</a>
-      <a href="blog.html"     class="nav-link" data-nav="blog">Blog</a>
-      <a href="careers.html"  class="nav-link" data-nav="careers">Careers</a>
-      <a href="contact.html"  class="nav-cta"  data-nav="contact">Get a Quote</a>
-    </nav>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#how"      class="nav-link">How It Works</a></li>
+      <li><a href="#reviews"  class="nav-link">Reviews</a></li>
+      <li><a href="#blog"     class="nav-link">Blog</a></li>
+      <li><a href="#contact"  class="nav-link nav-cta-btn">Get a Quote</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
-</header>
-<div class="mobile-menu glass" id="mobile-menu" aria-hidden="true">
-  <a href="services.html" class="mob-link">Services</a>
-  <a href="carriers.html" class="mob-link">Carriers</a>
-  <a href="about.html"    class="mob-link">About Us</a>
-  <a href="reviews.html"  class="mob-link">Reviews</a>
-  <a href="blog.html"     class="mob-link">Blog</a>
-  <a href="careers.html"  class="mob-link">Careers</a>
-  <a href="contact.html"  class="mob-link mob-cta">Get a Quote</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     SECTION 1 — HERO
+══════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg-overlay"></div>
+  <div id="hero-particles"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="pulse-dot"></span>
+      Serving All 48 Contiguous States
+    </div>
+
+    <h1 class="hero-h1">
+      Reliable Freight Brokerage<br />
+      <span class="hero-highlight">Across the USA</span>
+    </h1>
+    <p class="hero-sub">
+      We connect shippers with trusted carriers in minutes —<br class="br-hide" />
+      Fast, Safe &amp; Affordable. We help shippers move loads faster &amp;<br class="br-hide" />
+      carriers get high-paying loads daily.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-orange btn-lg">
+        <i class="fas fa-file-invoice-dollar"></i> Get a Free Quote
+      </a>
+      <a href="#carriers-section" class="btn btn-ghost-white btn-lg">
+        <i class="fas fa-truck"></i> Become a Carrier
+      </a>
+    </div>
+
+    <!-- Stats row -->
+    <div class="hero-stats">
+      <div class="hstat">
+        <span class="hstat-n" data-count="500">0</span><span class="hstat-u">+</span>
+        <span class="hstat-l">Verified Carriers</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-n" data-count="48">0</span><span class="hstat-u"></span>
+        <span class="hstat-l">States Covered</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-n" data-count="98">0</span><span class="hstat-u">%</span>
+        <span class="hstat-l">On-Time Rate</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <span class="hstat-n" data-count="24">0</span><span class="hstat-u">/7</span>
+        <span class="hstat-l">Live Support</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="hero-scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll down</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     TRUST BAR
+══════════════════════════════════════════ -->
+<div class="trust-strip">
+  <div class="ts-track">
+    <div class="ts-item"><i class="fas fa-certificate"></i> FMCSA Licensed Broker</div>
+    <div class="ts-item"><i class="fas fa-shield-halved"></i> Fully Bonded &amp; Insured</div>
+    <div class="ts-item"><i class="fas fa-location-dot"></i> Real-Time Tracking</div>
+    <div class="ts-item"><i class="fas fa-tag"></i> No Hidden Fees</div>
+    <div class="ts-item"><i class="fas fa-headset"></i> 24/7 Live Dispatch</div>
+    <div class="ts-item"><i class="fas fa-star"></i> Top-Rated Carrier Network</div>
+    <div class="ts-item"><i class="fas fa-truck-fast"></i> Same-Day Capacity</div>
+    <!-- duplicated for seamless loop -->
+    <div class="ts-item"><i class="fas fa-certificate"></i> FMCSA Licensed Broker</div>
+    <div class="ts-item"><i class="fas fa-shield-halved"></i> Fully Bonded &amp; Insured</div>
+    <div class="ts-item"><i class="fas fa-location-dot"></i> Real-Time Tracking</div>
+    <div class="ts-item"><i class="fas fa-tag"></i> No Hidden Fees</div>
+    <div class="ts-item"><i class="fas fa-headset"></i> 24/7 Live Dispatch</div>
+    <div class="ts-item"><i class="fas fa-star"></i> Top-Rated Carrier Network</div>
+    <div class="ts-item"><i class="fas fa-truck-fast"></i> Same-Day Capacity</div>
+  </div>
 </div>
 
-<main>
-  <!-- TRUST BAR -->
-  <div class="trust-bar" style="margin-top:var(--nav-h)">
-    <div class="container">
-      <span class="trust-label">Trusted nationwide</span>
-      <div class="trust-items">
-        <div class="trust-item"><span>✓</span> FMCSA Licensed</div>
-        <div class="trust-item"><span>✓</span> Fully Bonded &amp; Insured</div>
-        <div class="trust-item"><span>✓</span> Real-Time Tracking</div>
-        <div class="trust-item"><span>✓</span> No Hidden Fees</div>
-        <div class="trust-item"><span>✓</span> 24/7 Live Support</div>
+<!-- ══════════════════════════════════════════
+     SECTION 2 — ABOUT
+══════════════════════════════════════════ -->
+<section class="sec" id="about">
+  <div class="container">
+    <div class="about-wrap">
+
+      <div class="about-imgs" data-aos="fade-right" data-aos-duration="900">
+        <div class="ai-big">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=75" alt="KPL Brokerage fleet of trucks" loading="lazy" />
+        </div>
+        <div class="ai-small">
+          <img src="https://images.unsplash.com/photo-1598737129494-69cb30f96a73?auto=format&fit=crop&w=400&q=75" alt="KPL logistics dispatch center" loading="lazy" />
+        </div>
+        <div class="ai-float-badge">
+          <i class="fas fa-award"></i>
+          <strong>FMCSA</strong>
+          <span>Licensed</span>
+        </div>
+      </div>
+
+      <div class="about-text" data-aos="fade-left" data-aos-duration="900" data-aos-delay="100">
+        <span class="sec-tag">About KPL Brokerage LLC</span>
+        <h2 class="sec-title">Built from Real<br /><span>Dispatch Experience.</span></h2>
+        <p>KPL Brokerage LLC connects shippers with reliable carriers across the United States. We provide fast, reliable, and cost-effective freight solutions across the USA — backed by years of real trucking dispatch experience through our parent operation, Chase Logistics.</p>
+        <p>Our founders have dispatched drivers, negotiated rates, and managed carrier relationships from the ground up. That firsthand knowledge shapes every decision we make and every load we move.</p>
+        <p>Today, KPL Brokerage LLC is fully licensed and bonded, serving shippers and carriers across all 48 contiguous states — with the carrier-first mindset that built our reputation.</p>
+
+        <div class="about-badges">
+          <div class="abadge"><i class="fas fa-handshake"></i> Integrity</div>
+          <div class="abadge"><i class="fas fa-eye"></i> Transparency</div>
+          <div class="abadge"><i class="fas fa-bolt"></i> Reliability</div>
+          <div class="abadge"><i class="fas fa-seedling"></i> Partnership</div>
+        </div>
+
+        <div class="about-creds">
+          <div class="cred-item">
+            <i class="fas fa-id-card"></i>
+            <span><strong>MC Number:</strong> Available on request</span>
+          </div>
+          <div class="cred-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span><strong>Based in:</strong> Irvine, CA 92618</span>
+          </div>
+          <div class="cred-item">
+            <i class="fas fa-globe"></i>
+            <span><strong>Coverage:</strong> All 48 Contiguous States</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-blue">
+          Work With Us <i class="fas fa-arrow-right"></i>
+        </a>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" aria-label="Hero">
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <div class="hero-badge glass-sm reveal">
-          <span class="badge-dot"></span>
-          Now serving all 48 contiguous states
-        </div>
-        <h1 class="hero-title reveal reveal-d1">
-          Freight That Moves<br/><em>The Way It Should.</em>
-        </h1>
-        <p class="hero-sub reveal reveal-d2">
-          Built from a proven dispatch network with hundreds of carriers —<br/>
-          KPL Brokerage isn't new to logistics. <strong>We know how freight truly moves.</strong>
-        </p>
-        <div class="hero-btns reveal reveal-d3">
-          <a href="contact.html" class="btn-primary">
-            <svg viewBox="0 0 20 20" fill="none"><path d="M3 10h14M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Get an Instant Quote
-          </a>
-          <a href="services.html" class="btn-ghost">Explore Services</a>
-        </div>
-
-        <!-- STATS -->
-        <div class="hero-stats glass reveal reveal-d4">
-          <div class="stat"><span class="stat-n" data-count="500">0</span><span class="stat-u">+</span><span class="stat-l">Carriers Nationwide</span></div>
-          <div class="stat-div"></div>
-          <div class="stat"><span class="stat-n" data-count="48">0</span><span class="stat-u"></span><span class="stat-l">States Covered</span></div>
-          <div class="stat-div"></div>
-          <div class="stat"><span class="stat-n" data-count="98">0</span><span class="stat-u">%</span><span class="stat-l">On-Time Delivery</span></div>
-          <div class="stat-div"></div>
-          <div class="stat"><span class="stat-n" data-count="24">0</span><span class="stat-u">/7</span><span class="stat-l">Live Support</span></div>
-        </div>
-      </div>
-
-      <!-- LIVE SHIPMENT CARD -->
-      <div class="freight-card glass reveal reveal-d3" aria-hidden="true">
-        <div class="fc-top">
-          <span class="fc-live"><span class="fc-dot"></span>Live Shipment</span>
-          <span class="fc-id">#KPL-2847</span>
-        </div>
-        <div class="fc-route">
-          <span class="fc-city">Chicago, IL</span>
-          <div class="fc-track"><div class="fc-progress"></div><div class="fc-truck-icon">🚛</div></div>
-          <span class="fc-city">Los Angeles, CA</span>
-        </div>
-        <div class="fc-meta">
-          <span>FTL · Dry Van · 42,000 lbs</span>
-          <span class="fc-on">✓ On Schedule</span>
-        </div>
-        <div class="fc-divider"></div>
-        <div class="fc-info-row">
-          <div class="fc-info"><span>Pickup</span><strong>Today 08:00</strong></div>
-          <div class="fc-info"><span>ETA</span><strong>Jan 16 14:00</strong></div>
-          <div class="fc-info"><span>Driver</span><strong>Confirmed</strong></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES PREVIEW -->
-  <section class="section" aria-labelledby="srv-h">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What We Do</span>
-        <h2 class="section-title" id="srv-h">End-to-End Freight Solutions</h2>
-        <p class="section-sub">From full truckloads to specialized heavy haul — we match your freight with the right carrier, every time.</p>
-      </div>
-      <div class="services-preview">
-        <a href="services.html" class="sp-card glass reveal">
-          <div class="sp-icon blue">🚛</div>
-          <h3>Full Truckload (FTL)</h3>
-          <p>Dedicated trucks, direct routes, full trailer control.</p>
-        </a>
-        <a href="services.html" class="sp-card glass reveal reveal-d1">
-          <div class="sp-icon teal">📦</div>
-          <h3>Less Than Truckload (LTL)</h3>
-          <p>Pay for the space you use. No compromises on visibility.</p>
-        </a>
-        <a href="services.html" class="sp-card glass reveal reveal-d2">
-          <div class="sp-icon orange">⚡</div>
-          <h3>Expedited &amp; Time-Critical</h3>
-          <p>Same-day mobilization. 24/7 dedicated support.</p>
-        </a>
-        <a href="services.html" class="sp-card glass reveal reveal-d3">
-          <div class="sp-icon slate">🏗️</div>
-          <h3>Flatbed &amp; Specialized</h3>
-          <p>Oversized loads, permits, escorts — handled completely.</p>
-        </a>
-        <a href="services.html" class="sp-card glass reveal reveal-d1">
-          <div class="sp-icon cyan">❄️</div>
-          <h3>Refrigerated / Reefer</h3>
-          <p>Cold chain integrity for food, pharma, and biotech.</p>
-        </a>
-        <a href="services.html" class="sp-card glass reveal reveal-d2">
-          <div class="sp-icon violet">🔗</div>
-          <h3>Managed Logistics</h3>
-          <p>Dedicated lane programs and full supply chain integration.</p>
-        </a>
-      </div>
-      <div style="text-align:center;margin-top:40px;">
-        <a href="services.html" class="btn-primary">View All Services →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHY KPL -->
-  <section class="section section-alt" aria-labelledby="why-h">
-    <div class="container">
-      <div class="why-split">
-        <div class="why-left reveal">
-          <span class="section-tag">Why KPL Brokerage</span>
-          <h2 class="section-title" id="why-h">Not Your Average Broker.</h2>
-          <p>KPL Brokerage grew from Chase Logistics — a dispatch house managing hundreds of active carriers. We didn't enter the brokerage world cold. We brought real relationships, operational depth, and carrier trust built over years.</p>
-          <p>That means better capacity, better rates, and better service for every load you hand us.</p>
-          <a href="about.html" class="btn-primary" style="margin-top:24px">Our Story →</a>
-        </div>
-        <div class="why-cards">
-          <div class="why-card glass reveal"><div class="wc-n">01</div><h3>Carrier-First Culture</h3><p>Carriers choose to work with us. Better partnerships mean better results for shippers.</p></div>
-          <div class="why-card glass reveal reveal-d1"><div class="wc-n">02</div><h3>Dispatch House Roots</h3><p>Hundreds of pre-vetted carriers already in our network from day one.</p></div>
-          <div class="why-card glass reveal reveal-d2"><div class="wc-n">03</div><h3>Transparent Pricing</h3><p>Clear quotes, no bait-and-switch. We stand behind every number we give you.</p></div>
-          <div class="why-card glass reveal reveal-d3"><div class="wc-n">04</div><h3>Real People, Always</h3><p>A live logistics expert answers every time. No bots. No runaround.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- QUICK REVIEWS -->
-  <section class="section" aria-labelledby="rv-h">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What People Say</span>
-        <h2 class="section-title" id="rv-h">Trusted By Shippers &amp; Carriers</h2>
-      </div>
-      <div class="reviews-row">
-        <div class="rv-card glass reveal">
-          <div class="rv-stars">★★★★★</div>
-          <p>"KPL picked up a same-day load when our regular carrier fell through. Fast, accurate, professional. Exactly what you need in a crisis."</p>
-          <div class="rv-auth"><div class="rv-av">MD</div><div><strong>Marcus D.</strong><span>Shipper · Manufacturing, Ohio</span></div></div>
-        </div>
-        <div class="rv-card glass reveal reveal-d1">
-          <div class="rv-stars">★★★★★</div>
-          <p>"Most brokers treat carriers like numbers. KPL communicates clearly, pays on time, and actually cares about keeping me rolling."</p>
-          <div class="rv-auth"><div class="rv-av">TH</div><div><strong>Tom H.</strong><span>Owner-Operator · Texas</span></div></div>
-        </div>
-        <div class="rv-card glass reveal reveal-d2">
-          <div class="rv-stars">★★★★★</div>
-          <p>"Zero cold-chain failures since we switched. Their reefer network is solid and the team knows what they're doing."</p>
-          <div class="rv-auth"><div class="rv-av">SA</div><div><strong>Sofia A.</strong><span>Logistics Manager · Ag, California</span></div></div>
-        </div>
-      </div>
-      <div style="text-align:center;margin-top:36px;">
-        <a href="reviews.html" class="btn-ghost">Read All Reviews →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA BANNER -->
-  <section class="cta-banner section-alt">
-    <div class="container">
-      <div class="cta-inner glass reveal">
-        <div class="cta-text">
-          <h2>Ready to Move Your Freight?</h2>
-          <p>Get a quote in under 60 seconds. A real logistics expert will follow up within the hour.</p>
-        </div>
-        <div class="cta-btns">
-          <a href="contact.html" class="btn-primary">Get a Free Quote</a>
-          <a href="carriers.html" class="btn-ghost">Join as a Carrier</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="footer" role="contentinfo">
+<!-- ══════════════════════════════════════════
+     SECTION 3 — SERVICES
+══════════════════════════════════════════ -->
+<section class="sec sec-gray" id="services">
   <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="logo-wrap">
-          <span class="logo-icon" style="width:32px;height:25px;color:var(--blue-bright)"><svg viewBox="0 0 40 30" fill="none"><rect x="0" y="9" width="24" height="13" rx="3" fill="currentColor" opacity=".9"/><rect x="24" y="13" width="16" height="9" rx="2" fill="currentColor" opacity=".65"/><circle cx="7" cy="24" r="3.2" fill="currentColor"/><circle cx="31" cy="24" r="3.2" fill="currentColor"/></svg></span>
-          <span class="logo-text">KPL <em>Brokerage</em></span>
-        </div>
-        <p>Built from a proven dispatch network. We know how freight truly moves.</p>
-        <div class="footer-social">
-          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
-          <a href="#" class="social-btn" aria-label="Facebook">f</a>
-          <a href="#" class="social-btn" aria-label="X">𝕏</a>
-        </div>
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">What We Offer</span>
+      <h2 class="sec-title">Our Freight <span>Services</span></h2>
+      <p class="sec-sub">From a single pallet to a full fleet — we match your freight with the right carrier, coast to coast.</p>
+    </div>
+
+    <div class="svc-grid">
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="svc-icon-box blue"><i class="fas fa-truck-moving"></i></div>
+        <h3>Full Truckload (FTL)</h3>
+        <p>Dedicated trucks for large shipments. Direct routes, faster transit, and total trailer control. Ideal for high-volume shippers who need maximum reliability.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Dry van, flatbed &amp; reefer options</li>
+          <li><i class="fas fa-check"></i> Direct point-to-point routing</li>
+          <li><i class="fas fa-check"></i> Real-time GPS visibility</li>
+          <li><i class="fas fa-check"></i> Same-day booking available</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Get FTL Quote <i class="fas fa-arrow-right"></i></a>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <a href="services.html">Full Truckload (FTL)</a>
-        <a href="services.html">Less Than Truckload (LTL)</a>
-        <a href="services.html">Expedited Freight</a>
-        <a href="services.html">Flatbed &amp; Specialized</a>
-        <a href="services.html">Refrigerated / Reefer</a>
-        <a href="services.html">Managed Logistics</a>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-icon-box orange"><i class="fas fa-boxes-stacked"></i></div>
+        <h3>Less Than Truckload (LTL)</h3>
+        <p>Only pay for the space your freight uses. KPL optimizes LTL shipments across our carrier network to reduce costs without compromising delivery performance.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Freight class expertise &amp; NMFC guidance</li>
+          <li><i class="fas fa-check"></i> Liftgate &amp; inside delivery available</li>
+          <li><i class="fas fa-check"></i> Residential &amp; commercial delivery</li>
+          <li><i class="fas fa-check"></i> Accessorial management included</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Get LTL Pricing <i class="fas fa-arrow-right"></i></a>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <a href="about.html">About KPL Brokerage</a>
-        <a href="carriers.html">For Carriers</a>
-        <a href="careers.html">Careers</a>
-        <a href="blog.html">Blog &amp; Insights</a>
-        <a href="reviews.html">Customer Reviews</a>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-icon-box teal"><i class="fas fa-temperature-low"></i></div>
+        <h3>Refrigerated / Reefer</h3>
+        <p>Cold chain integrity for food, pharmaceuticals, and biotech. Food-grade certified carriers with pre-cooling and continuous temperature monitoring throughout transit.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Single &amp; multi-temperature options</li>
+          <li><i class="fas fa-check"></i> Food-grade certified carriers</li>
+          <li><i class="fas fa-check"></i> FSMA-compliant network</li>
+          <li><i class="fas fa-check"></i> Temperature logs provided on delivery</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Ship Refrigerated <i class="fas fa-arrow-right"></i></a>
       </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+18005756683">1-800-KPL-MOVE</a>
-        <a href="mailto:info@kplbrokerage.com">info@kplbrokerage.com</a>
-        <a href="mailto:carriers@kplbrokerage.com">carriers@kplbrokerage.com</a>
-        <a href="contact.html">Get a Quote</a>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="svc-icon-box red"><i class="fas fa-bolt"></i></div>
+        <h3>Expedited &amp; Time-Critical</h3>
+        <p>When freight can't wait, we mobilize immediately. Our expedited network handles hot loads, production-critical shipments, and emergency moves with straight-through driver teams.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Same-day &amp; next-day options</li>
+          <li><i class="fas fa-check"></i> Straight-through driver teams</li>
+          <li><i class="fas fa-check"></i> 24/7 dedicated expedite desk</li>
+          <li><i class="fas fa-check"></i> Air freight coordination if needed</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Expedite My Freight <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-icon-box purple"><i class="fas fa-train"></i></div>
+        <h3>Intermodal Shipping</h3>
+        <p>Combine rail and truck for cost-effective long-haul freight. Ideal for high-volume, non-time-critical shipments that benefit from lower per-mile rail rates.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Rail + truck combined routing</li>
+          <li><i class="fas fa-check"></i> Lower cost on long-haul lanes</li>
+          <li><i class="fas fa-check"></i> 53' containers available</li>
+          <li><i class="fas fa-check"></i> End-to-end tracking provided</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-icon-box dark"><i class="fas fa-chart-line"></i></div>
+        <h3>Managed Transportation</h3>
+        <p>For businesses shipping high volumes across multiple lanes. KPL builds dedicated freight programs, manages recurring routes, and integrates directly into your supply chain.</p>
+        <ul class="svc-bullets">
+          <li><i class="fas fa-check"></i> Dedicated lane management</li>
+          <li><i class="fas fa-check"></i> Freight spend analytics &amp; reporting</li>
+          <li><i class="fas fa-check"></i> 3PL integration support</li>
+          <li><i class="fas fa-check"></i> KPI dashboards &amp; quarterly reviews</li>
+        </ul>
+        <a href="#contact" class="svc-cta">Build My Program <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Industries row -->
+    <div class="industries-row" data-aos="fade-up" data-aos-delay="100">
+      <p class="ind-label">Industries We Serve:</p>
+      <div class="ind-pills">
+        <span>🌾 Agriculture</span><span>🏗️ Construction</span><span>🛒 E-Commerce</span>
+        <span>🏭 Manufacturing</span><span>💊 Pharma</span><span>⚡ Energy &amp; Oil</span>
+        <span>🚗 Automotive</span><span>🏥 Healthcare</span><span>✈️ Aerospace</span>
+        <span>🪵 Lumber</span>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2025 KPL Brokerage. All rights reserved. FMCSA Licensed. Fully Bonded &amp; Insured.</p>
-      <div class="footer-legal">
+
+    <div class="sec-cta-row" data-aos="fade-up">
+      <a href="#contact" class="btn btn-blue">Request a Quote Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 4 — WHY CHOOSE US
+══════════════════════════════════════════ -->
+<section class="sec why-sec" id="why">
+  <div class="why-shape"></div>
+  <div class="container">
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">Why KPL Brokerage</span>
+      <h2 class="sec-title">Why Choose <span>KPL?</span></h2>
+      <p class="sec-sub">We grew from Chase Logistics — a dispatch house with hundreds of carrier relationships built before the brokerage ever existed. That's the difference.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card" data-aos="zoom-in" data-aos-delay="0">
+        <div class="why-icon-wrap">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Fast Load Matching</h3>
+        <p>Our carrier network and experienced team matches your load in minutes — not hours. Speed matters when freight moves and money is on the line.</p>
+      </div>
+      <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="why-icon-wrap">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>24/7 Live Support</h3>
+        <p>Real humans answer every call — night, weekend, or holiday. Our dispatch team is always on so your freight never waits for an answer.</p>
+      </div>
+      <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="why-icon-wrap">
+          <i class="fas fa-shield-halved"></i>
+        </div>
+        <h3>Verified Carriers Only</h3>
+        <p>Every carrier in our network is fully vetted — FMCSA authority, insurance, safety rating, and performance history checked before every load.</p>
+      </div>
+      <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="why-icon-wrap">
+          <i class="fas fa-tag"></i>
+        </div>
+        <h3>Competitive Rates</h3>
+        <p>Transparent pricing with no hidden fees. Our deep carrier relationships translate directly into better rates passed on to every shipper we work with.</p>
+      </div>
+    </div>
+
+    <!-- Trust proof bar -->
+    <div class="proof-bar" data-aos="fade-up" data-aos-delay="100">
+      <div class="proof-item">
+        <i class="fas fa-certificate"></i>
+        <div>
+          <strong>FMCSA Licensed</strong>
+          <span>Fully bonded &amp; insured freight broker</span>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <i class="fas fa-map-marked-alt"></i>
+        <div>
+          <strong>All 48 States</strong>
+          <span>Nationwide coverage, coast to coast</span>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <i class="fas fa-users"></i>
+        <div>
+          <strong>500+ Carriers</strong>
+          <span>Pre-vetted, active carrier partners</span>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <i class="fas fa-clock"></i>
+        <div>
+          <strong>60-Min Response</strong>
+          <span>On every quote request submitted</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-cta-row" data-aos="fade-up">
+      <a href="#contact" class="btn btn-orange">Get a Quote Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 5 — HOW IT WORKS
+══════════════════════════════════════════ -->
+<section class="sec sec-gray" id="how">
+  <div class="container">
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">Simple Process</span>
+      <h2 class="sec-title">How It <span>Works</span></h2>
+      <p class="sec-sub">Getting your freight moved with KPL is simple, fast, and stress-free — just 3 steps.</p>
+    </div>
+
+    <div class="how-grid">
+      <div class="how-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="how-num">01</div>
+        <div class="how-icon"><i class="fas fa-file-alt"></i></div>
+        <h3>Submit Load Details</h3>
+        <p>Tell us your origin, destination, freight type, weight, and pickup date. Use our quick quote form or call us directly — whichever is faster for you.</p>
+      </div>
+      <div class="how-arrow" data-aos="fade-up" data-aos-delay="50"><i class="fas fa-chevron-right"></i></div>
+      <div class="how-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="how-num">02</div>
+        <div class="how-icon"><i class="fas fa-search"></i></div>
+        <h3>We Find the Best Carrier</h3>
+        <p>Our team instantly searches our vetted carrier network to find the best match for your lane, equipment, and timeline. We handle all negotiation and booking.</p>
+      </div>
+      <div class="how-arrow" data-aos="fade-up" data-aos-delay="150"><i class="fas fa-chevron-right"></i></div>
+      <div class="how-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="how-num">03</div>
+        <div class="how-icon"><i class="fas fa-box-open"></i></div>
+        <h3>Load Delivered Safely</h3>
+        <p>Your freight moves with real-time visibility. We track every shipment and keep you informed at every stage until your load is delivered safely and on time.</p>
+      </div>
+    </div>
+
+    <div class="sec-cta-row" data-aos="fade-up">
+      <a href="#contact" class="btn btn-blue">Start Now — Get a Free Quote <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 6 — SHIPPERS
+══════════════════════════════════════════ -->
+<section class="sec" id="shippers-section">
+  <div class="container">
+    <div class="split-wrap">
+      <div class="split-text-side" data-aos="fade-right" data-aos-duration="900">
+        <span class="sec-tag">For Shippers</span>
+        <h2 class="sec-title">Move Freight Easily<br /><span>With Trusted Carriers.</span></h2>
+        <p>Stop chasing capacity on load boards. KPL Brokerage gives you instant access to our verified carrier network — with real-time tracking, transparent pricing, and a dedicated rep who knows your freight inside out.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> Same-day and next-day capacity available</li>
+          <li><i class="fas fa-check-circle"></i> All equipment types: van, flat, reefer, step-deck</li>
+          <li><i class="fas fa-check-circle"></i> Real-time GPS shipment visibility</li>
+          <li><i class="fas fa-check-circle"></i> Transparent pricing — no surprises at invoice</li>
+          <li><i class="fas fa-check-circle"></i> Dedicated account manager for your lanes</li>
+          <li><i class="fas fa-check-circle"></i> FMCSA licensed, fully bonded and insured</li>
+        </ul>
+        <a href="#contact" class="btn btn-blue">
+          <i class="fas fa-ship"></i> Ship My Freight
+        </a>
+      </div>
+      <div class="split-img-side" data-aos="fade-left" data-aos-duration="900" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=75" alt="Shipper coordinating freight" loading="lazy" />
+        <div class="float-tag float-tag-right">
+          <i class="fas fa-clock"></i>
+          <div><strong>60-Min Response</strong><span>On every quote</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 7 — CARRIERS
+══════════════════════════════════════════ -->
+<section class="sec sec-gray" id="carriers-section">
+  <div class="container">
+    <div class="split-wrap split-reverse">
+      <div class="split-img-side" data-aos="fade-right" data-aos-duration="900">
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=700&q=75" alt="Carrier trucks ready for dispatch" loading="lazy" />
+        <div class="float-tag float-tag-left">
+          <i class="fas fa-dollar-sign"></i>
+          <div><strong>Quick Pay</strong><span>24–48 hrs after delivery</span></div>
+        </div>
+      </div>
+      <div class="split-text-side" data-aos="fade-left" data-aos-duration="900" data-aos-delay="100">
+        <span class="sec-tag">For Carriers</span>
+        <h2 class="sec-title">Get Consistent Loads.<br /><span>Grow Your Business.</span></h2>
+        <p>KPL Brokerage treats carriers like partners, not commodities. We pay fast, book honestly, give you accurate load information, and assign you a dedicated rep who actually knows your operation and preferred lanes.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> Quick pay in as little as 24–48 hours</li>
+          <li><i class="fas fa-check-circle"></i> No forced dispatch — you choose every load</li>
+          <li><i class="fas fa-check-circle"></i> Accurate weight &amp; dimensions guaranteed</li>
+          <li><i class="fas fa-check-circle"></i> 24/7 dispatch support — real humans only</li>
+          <li><i class="fas fa-check-circle"></i> Onboard in under 10 minutes</li>
+          <li><i class="fas fa-check-circle"></i> Growing lane network across all 48 states</li>
+        </ul>
+        <a href="#contact" class="btn btn-orange">
+          <i class="fas fa-truck"></i> Join Our Carrier Network
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 8 — REVIEWS / TESTIMONIALS
+══════════════════════════════════════════ -->
+<section class="sec" id="reviews">
+  <div class="container">
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">Customer Reviews</span>
+      <h2 class="sec-title">What Shippers &amp; <span>Carriers Say</span></h2>
+      <p class="sec-sub">Real feedback from real people who move freight with KPL Brokerage every day.</p>
+    </div>
+
+    <!-- Rating summary -->
+    <div class="rating-row" data-aos="fade-up">
+      <div class="rating-box">
+        <div class="rb-score">4.9</div>
+        <div class="rb-stars">★★★★★</div>
+        <div class="rb-label">Overall Rating</div>
+      </div>
+      <div class="rating-box">
+        <div class="rb-score" style="color:#22c55e">98%</div>
+        <div class="rb-stars" style="color:#22c55e">✓✓✓✓✓</div>
+        <div class="rb-label">On-Time Delivery</div>
+      </div>
+      <div class="rating-box">
+        <div class="rb-score">4.8</div>
+        <div class="rb-stars">★★★★★</div>
+        <div class="rb-label">Carrier Satisfaction</div>
+      </div>
+      <div class="rating-box">
+        <div class="rb-score">4.9</div>
+        <div class="rb-stars">★★★★★</div>
+        <div class="rb-label">Communication</div>
+      </div>
+    </div>
+
+    <!-- Review cards -->
+    <div class="rv-grid">
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"KPL picked up a same-day load when our regular carrier fell through. The rep was calm, fast, and the driver showed up with everything correct. That's exactly what you need in a crisis — and I've never gotten that from any other broker."</p>
+        <div class="rv-footer">
+          <div class="rv-av">MD</div>
+          <div>
+            <strong>Marcus D.</strong>
+            <span>Supply Chain Manager · Manufacturing, Ohio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"Most brokers treat carriers like they're disposable. KPL is completely different. They communicate clearly, pay on time, and actually care about keeping me rolling. I run their loads whenever they have something in my lane."</p>
+        <div class="rv-footer">
+          <div class="rv-av">TH</div>
+          <div>
+            <strong>Tom H.</strong>
+            <span>Owner-Operator · Texas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"Zero cold-chain failures since we switched to KPL. Their reefer network is solid and the team actually understands what food-grade compliance means. That level of knowledge is rare in this industry."</p>
+        <div class="rv-footer">
+          <div class="rv-av">SA</div>
+          <div>
+            <strong>Sofia A.</strong>
+            <span>Logistics Director · Agriculture, California</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"Quick pay is absolutely real — I got paid in 36 hours after my first load. No runaround, no processing delays. Just money in the account. That alone separates KPL from 90% of brokers I've worked with."</p>
+        <div class="rv-footer">
+          <div class="rv-av">RL</div>
+          <div>
+            <strong>R. Lopez</strong>
+            <span>Small Fleet Owner · Arizona</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"What impressed me most was the proactive communication. I always knew where my shipment was, and when there was a delay, they called me before I even had to ask. That level of transparency is extremely rare."</p>
+        <div class="rv-footer">
+          <div class="rv-av">JR</div>
+          <div>
+            <strong>James R.</strong>
+            <span>VP Supply Chain · Retail, New York</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="rv-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="rv-stars">★★★★★</div>
+        <p>"We moved an oversized generator across four states with KPL — permits, pilot cars, everything. They handled the entire process without me making a single additional call. Completely seamless from start to finish."</p>
+        <div class="rv-footer">
+          <div class="rv-av">BK</div>
+          <div>
+            <strong>Brian K.</strong>
+            <span>Operations Manager · Energy, Texas</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="sec-cta-row" data-aos="fade-up">
+      <a href="#contact" class="btn btn-blue">Experience KPL — Get a Quote <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 9 — BLOG
+══════════════════════════════════════════ -->
+<section class="sec sec-gray" id="blog">
+  <div class="container">
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">Blog &amp; Insights</span>
+      <h2 class="sec-title">Freight Knowledge, <span>Straight Talk.</span></h2>
+      <p class="sec-sub">Market insights, carrier tips, and shipper guides from our logistics team.</p>
+    </div>
+
+    <div class="blog-grid">
+
+      <article class="blog-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1542903660-eedba2cda473?auto=format&fit=crop&w=600&q=75" alt="Freight market trends 2025" loading="lazy" />
+          <span class="blog-cat">Market Insights</span>
+        </div>
+        <div class="blog-content">
+          <p class="blog-date"><i class="fas fa-calendar-alt"></i> January 2025 · 5 min read</p>
+          <h3>Why Freight Rates Are Shifting in 2025 — And How to Stay Ahead</h3>
+          <p>Capacity, fuel, and driver markets are tightening faster than most shippers expect. After two years of rate softness, the market is shifting. Here's what we're seeing across our carrier network and three practical steps to protect your freight budget going into Q2.</p>
+          <div class="blog-tags">
+            <span>Freight Rates</span><span>Market Update</span><span>Shippers</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1633158829799-96bb13cab779?auto=format&fit=crop&w=600&q=75" alt="Reduce shipping costs guide" loading="lazy" />
+          <span class="blog-cat">Shipper Guide</span>
+        </div>
+        <div class="blog-content">
+          <p class="blog-date"><i class="fas fa-calendar-alt"></i> December 2024 · 6 min read</p>
+          <h3>5 Proven Ways to Reduce Shipping Costs Without Sacrificing Service Quality</h3>
+          <p>Smart shippers don't just cut rates — they build better carrier relationships and optimize their freight programs. Here's how to reduce costs while actually improving service consistency and on-time performance across your lanes.</p>
+          <div class="blog-tags">
+            <span>Cost Savings</span><span>Optimization</span><span>Shippers</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=75" alt="Carrier tips for owner operators" loading="lazy" />
+          <span class="blog-cat">Carrier Tips</span>
+        </div>
+        <div class="blog-content">
+          <p class="blog-date"><i class="fas fa-calendar-alt"></i> November 2024 · 4 min read</p>
+          <h3>5 Things Owner-Operators Must Verify Before Working With a New Broker</h3>
+          <p>Not all freight brokers operate the same way. Before you sign a rate confirmation with a new broker, there are five critical things every carrier and owner-operator should verify to protect their cash flow, operation, and authority.</p>
+          <div class="blog-tags">
+            <span>Carrier Tips</span><span>Owner-Operators</span><span>Safety</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="sec-cta-row" data-aos="fade-up">
+      <a href="#contact" class="btn btn-blue">Ready to Ship? Get a Quote <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 10 — COVERAGE AREA
+══════════════════════════════════════════ -->
+<section class="sec coverage-sec" id="coverage">
+  <div class="container">
+    <div class="coverage-inner" data-aos="fade-up">
+      <div class="cov-text">
+        <span class="sec-tag" style="color:#fff;background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3)">Coverage Area</span>
+        <h2 class="sec-title" style="color:#fff">Serving All <span style="color:var(--orange)">48 States</span><br />Across the USA</h2>
+        <p style="color:rgba(255,255,255,0.8)">From coast to coast and border to border — KPL Brokerage operates across the full lower 48, with carrier partners positioned in every major freight lane in the country.</p>
+        <div class="cov-states">
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Northeast Corridor</div>
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Southeast &amp; Gulf</div>
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Midwest Lanes</div>
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Mountain &amp; Plains</div>
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Pacific West Coast</div>
+          <div class="cs-item"><i class="fas fa-map-pin"></i> Texas &amp; Southwest</div>
+        </div>
+        <a href="#contact" class="btn btn-orange">Check My Lane <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="cov-map" data-aos="zoom-in" data-aos-delay="150">
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/USA_orthographic.svg/600px-USA_orthographic.svg.png" alt="KPL Brokerage USA coverage map" loading="lazy" /> -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/USA_orthographic.svg" alt="KPL Brokerage USA coverage map" loading="lazy" />
+        <div class="cov-badge"><span class="hstat-n" data-count="48">0</span><span>States</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 11 — CONTACT
+══════════════════════════════════════════ -->
+<section class="sec" id="contact">
+  <div class="container">
+    <div class="sec-header" data-aos="fade-up">
+      <span class="sec-tag">Get in Touch</span>
+      <h2 class="sec-title">Request a Free <span>Quote Today</span></h2>
+      <p class="sec-sub">No bots. No ticket queues. A real KPL logistics expert responds within 60 minutes — because your freight can't wait.</p>
+    </div>
+
+    <div class="contact-wrap">
+
+      <!-- Left: Info -->
+      <div class="contact-left" data-aos="fade-right" data-aos-duration="900">
+        <h3>Contact KPL Brokerage LLC</h3>
+        <p>Whether you're a shipper needing capacity or a carrier looking for consistent loads — reach out and our team will respond fast.</p>
+
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>General Inquiries</strong>
+            <a href="mailto:info@kplbrokerage.com">info@kplbrokerage.com</a>
+          </div>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>CEO / Leadership</strong>
+            <a href="mailto:ceo@kplbrokerage.com">ceo@kplbrokerage.com</a>
+          </div>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <strong>Dispatch Line</strong>
+            <a href="tel:+19496388000">(949) 638-8000</a>
+          </div>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon green"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/19496388000" target="_blank">Message us on WhatsApp</a>
+          </div>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-location-dot"></i></div>
+          <div>
+            <strong>Office Address</strong>
+            <span>7725 Gateway Unit 1430<br />Irvine, CA 92618</span>
+          </div>
+        </div>
+
+        <!-- Response guarantee -->
+        <div class="response-guarantee">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>60-Minute Response Guarantee</strong>
+            <p>All quote requests submitted during business hours receive a response within 60 minutes. After-hours submissions handled first thing the following morning.</p>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="csocial">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://wa.me/19496388000" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-right" data-aos="fade-left" data-aos-duration="900" data-aos-delay="100">
+        <form class="quote-form" id="contact-form" novalidate>
+          <h3>Request a Free Freight Quote</h3>
+
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="cf-name">Full Name *</label>
+              <input type="text" id="cf-name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="fg">
+              <label for="cf-phone">Phone Number *</label>
+              <input type="tel" id="cf-phone" name="phone" placeholder="(555) 000-0000" required />
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="cf-email">Email Address *</label>
+            <input type="email" id="cf-email" name="email" placeholder="john@company.com" required />
+          </div>
+
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="cf-origin">Origin (City, State)</label>
+              <input type="text" id="cf-origin" name="origin" placeholder="Chicago, IL" />
+            </div>
+            <div class="fg">
+              <label for="cf-dest">Destination (City, State)</label>
+              <input type="text" id="cf-dest" name="destination" placeholder="Los Angeles, CA" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="cf-service">Service Type</label>
+              <select id="cf-service" name="service">
+                <option value="">Select a service…</option>
+                <option>Full Truckload (FTL)</option>
+                <option>Less Than Truckload (LTL)</option>
+                <option>Refrigerated / Reefer</option>
+                <option>Expedited / Time-Critical</option>
+                <option>Intermodal</option>
+                <option>Managed Transportation</option>
+                <option>Become a Carrier Partner</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="cf-date">Desired Pickup Date</label>
+              <input type="date" id="cf-date" name="date" />
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="cf-message">Load Details / Message *</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Tell us about your freight — commodity, weight, special requirements, time window…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-blue btn-submit" id="form-btn">
+            <i class="fas fa-paper-plane"></i> Request a Quote Now
+          </button>
+          <p class="form-note">No spam. No commitment. A real logistics expert follows up within 60 minutes.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="kpl_logo.jpeg" alt="KPL Brokerage LLC" class="footer-logo" />
+          <p>KPL Brokerage LLC — Built from real dispatch experience. We connect shippers with trusted carriers fast, safely, and affordably across all 48 states.</p>
+          <p class="footer-addr"><i class="fas fa-location-dot"></i> 7725 Gateway Unit 1430, Irvine, CA 92618</p>
+          <p class="footer-addr"><i class="fas fa-envelope"></i> info@kplbrokerage.com</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://wa.me/19496388000" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Full Truckload (FTL)</a>
+          <a href="#services">Less Than Truckload (LTL)</a>
+          <a href="#services">Refrigerated / Reefer</a>
+          <a href="#services">Expedited Freight</a>
+          <a href="#services">Intermodal Shipping</a>
+          <a href="#services">Managed Transportation</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About KPL Brokerage</a>
+          <a href="#carriers-section">For Carriers</a>
+          <a href="#shippers-section">For Shippers</a>
+          <a href="#how">How It Works</a>
+          <a href="#reviews">Customer Reviews</a>
+          <a href="#blog">Blog &amp; Insights</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <a href="mailto:info@kplbrokerage.com"><i class="fas fa-envelope"></i> info@kplbrokerage.com</a>
+          <a href="mailto:ceo@kplbrokerage.com"><i class="fas fa-envelope"></i> ceo@kplbrokerage.com</a>
+          <a href="https://wa.me/19496388000"><i class="fab fa-whatsapp"></i> WhatsApp Chat</a>
+          <a href="#contact" class="footer-quote-link">→ Get a Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 KPL Brokerage LLC. All rights reserved. FMCSA Licensed Freight Broker. Fully Bonded &amp; Insured.</p>
+      <div class="footer-links">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
         <a href="#">Carrier Agreement</a>
@@ -293,6 +912,29 @@
   </div>
 </footer>
 
-<script src="app.js"></script>
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/19496388000" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tip">Chat with us!</span>
+</a>
+
+<!-- Back to Top -->
+<button class="back-top" id="back-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- Success overlay -->
+<div class="success-overlay" id="success-overlay">
+  <div class="so-box">
+    <div class="so-icon"><i class="fas fa-check"></i></div>
+    <h3>Quote Request Sent!</h3>
+    <p>A KPL logistics expert will contact you within 60 minutes during business hours.</p>
+    <button class="btn btn-blue" onclick="document.getElementById('success-overlay').classList.remove('active')">Close</button>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
